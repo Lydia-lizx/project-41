@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background-color: #202020;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN SECTION */
+
+.latest-releases {
+    width: 650px;
+    max-width: calc(100% - 20px);
+    margin: 40px 0 40px 8px;
+}
+/* EACH VIDEO CARD */
+
+.anime-card {
+    width: 100%;
+
+    margin: 0 0 50px 0;
+    padding: 0;
+
+    position: static;
+
+    transform: none;
+}
+
+/* VIDEO */
+
+.anime-card video {
+    width: 100%;
+    height: auto;
+
+    display: block;
+
+    margin: 0;
+    padding: 0;
+
+    border-radius: 8px;
+}
+
+/* TEXT UNDER VIDEO */
+
+.anime-info {
+    width: 100%;
+
+    padding-top: 15px;
+
+    margin: 0;
+}
+
+.anime-info h2 {
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.anime-info p {
+    font-size: 17px;
+    color: #dddddd;
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 850px) {
+
+    .latest-releases {
+        width: calc(100% - 30px);
+        margin: 25px auto;
+    }
+
+    .latest-releases h1 {
+        font-size: 30px;
+    }
+
+    .anime-card video {
+        width: 100%;
+    }
+}

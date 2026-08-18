@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Nav bar</title>
+        <style>
+            .pimg1,.pimg2,.pimg3{
+                position: relative;
+                opacity: 0.70;
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+            .pimg1{
+                background-image: url("image1.jpg");
+                min-height: 100%;
+            }
+            .pimg2{
+                background-image: url("image2.jpg");
+                min-height: 100%;
+            }
+            .pimg3{
+                background-image: url("image3.jpg");
+                min-height: 100%;
+            }
+            .section{
+                text-align: center;
+                padding: 50px 80px;
+            }
+            .section-dark{
+                background-color: #282E34;
+                color: #ddd;
+            }
+             .ptext{
+                position: absolute;
+                top: 50%;
+                width: 100%;
+                text-align: center;
+                color: #000;
+                font-size: 27px;
+                letter-spacing: 8px;
+                text-transform: uppercase;
+            }                   
+            .ptext .border{
+                background-color: #111;
+                color: #fff;
+                padding: 20px;
+            }
+            @media(max-width: 568px){
+                .pimg1,.pimg2,.pimg3{
+                    background-attachment: scroll;
+                }
+            }
+             .topnav{
+                    overflow:hidden;
+                    background-color:#333;
+                }
+                .topnav a{
+                   float:left;
+                   color:#1affa3;
+                   text-align:center;
+                   padding:14px 15px;
+                   text-decoration:none;
+                   font-size:17px;
+                }
+                .topnav a.active{
+                    background-color:#ffe066;
+                    color:black;
+                }
+                .topnav a:hover{
+                    background-color:#ddd;
+                    color:black;
+                }
+            .footer {
+                position: fixed;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                background-color:#000;
+                color: white;
+                text-align: center;
+                font-size: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a href="activity1.html" class="active">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+        <section>
+            <img src="mafia girl.jpg" alt="pic1" class="mySlides" style="height: 500px; width:100%;">
+            <img src="mafia girl1.jpg" alt="pic2" class="mySlides" style="height: 500px; width: 100%;">
+            <img src="mafia girl2.jpg" alt="pic3" class="mySlides" style="height: 500px; width: 100%;">
+        </section>
+        <h1>Hitori no shita</h1>
+  <p>
+    <img src="image4.jpg" style="width:350px;height:270px;float: right; margin-left:15px;">  
+ 
+ Perfect Addiction is a BL (Boys' Love) romance that focuses on two young men who unexpectedly become involved in each other's lives.
+
+One of them appears calm, confident, and put-together, while the other is more reserved and guarded.
+ As they spend more time together, they begin to understand each other's hidden struggles, emotional wounds, and insecurities.
+</p>
+  <br><br><br><br><br> <br><br><br><br><br>
+  <h1>Seven deadly sins</h1>
+  <p>
+    <img src="image2.jpg" style="width:350px; height:280px; float:right; margin-left:20px;">
+   The Seven Deadly Sins (Nanatsu no Taizai) is a fantasy, action-adventure anime. It takes place in a medieval fantasy setting featuring knights, magic, demons, and mythical races, and centers on epic, superpowered battles. 
+   The Kingdom of Liones is taken over by the Holy Knights. Princess Elizabeth sets out to find a legendary group of warriors called The Seven Deadly Sins, hoping they can help save the kingdom.
+
+She first meets Meliodas, who owns a traveling tavern and looks like a young boy—but is far stronger than he appears.
+
+As Elizabeth and Meliodas search for the other Sins, they uncover secrets about the kingdom, ancient races, and a conflict much bigger than anyone expected.
+  <h1>Attack on Titan</h1>
+  <p>
+    <img src="image3.jpg" style="width:350px; height:280px; float:right; margin-left:20px;">
+   For over 100 years, humanity has lived behind enormous walls to protect themselves from gigantic humanoid creatures called Titans.
+
+A young boy named Eren Yeager dreams of seeing the outside world. After a devastating attack changes his life forever, he joins the military with his friends Mikasa Ackerman and Armin Arlert to fight back.
+
+As the story unfolds, what starts as a fight for survival turns into a much bigger mystery about the world, history, and freedom.
+</p>
+ <script>
+            var myindex= 0
+            carousel()
+            function carousel(){
+                var i
+                var x= document.getElementsByClassName("mySlides")
+                for(i=0;i<x.length; i++){
+                    x[i].style.display= "none"
+                }
+                myindex++
+                if(myindex>x.length){myindex=1} 
+                x[myindex-1].style.display="block"
+                setTimeout(carousel,3000)
+            }
+        </script> 
+  <div class="footer">
+    <p>@ 2026 My Website. All rights reserved. Lydia</p>
+
+  </div>
+    </body>
+</html>
